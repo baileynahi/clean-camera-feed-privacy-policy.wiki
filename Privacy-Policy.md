@@ -1,6 +1,6 @@
 **Privacy Policy**
 
-Bailey Nahi built the [Clean Camera Feed] app as an iOS app. This App is distributed by Bailey Nahi and is intended for use as is.
+Bailey Nahi built the [Clean Camera Feed] iOS app. This App is distributed by Bailey Nahi and is intended for use as is.
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
 
